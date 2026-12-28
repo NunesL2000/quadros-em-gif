@@ -1,0 +1,10 @@
+{
+  "nome": "Quadros em GIF",
+  "linguagem": "Python",
+  "descricao": "Cria GIFs animados a partir de uma sequência de imagens de mesmas dimensões.",
+  "execucao": "python principal.py animacao.gif quadro1.png quadro2.png --duracao 300",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
